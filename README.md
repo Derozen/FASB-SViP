@@ -1,4 +1,4 @@
-Ce projet s’appuie sur l’étude numérique présentée dans l’article <b>Flow analysis of square-back simplified vehicles in platoon </b>publié dans l’International Journal of Heat and Fluid Flow (2017) par Charles-Henri Bruneau, Khodor Khadraa et Iraj Mortazavi. 
+Ce projet s’appuie sur l’étude numérique présentée dans l’article <b>Flow analysis of square-back simplified vehicles in platoon </b>publié dans l’International Journal of Heat and Fluid Flow (2017) par Charles-Henri Bruneau, Khodor Khadraa et Iraj Mortazavi (https://doi.org/10.1016/j.ijheatfluidflow.2017.05.008). 
 
 Ce code tente de recréer l'analyse aérodynamique de véhicules simplifiés par des corps d'Ahmed (Ahmed's body). Dans un premier temps, il recrée la géométrié des corps (1body.edp pour 1 seul corps et 2body.edp pour 2 corps). Il a été réalisé avec le langage FreeFem++.
 
